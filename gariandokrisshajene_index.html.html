@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krissha's Cake and Pastries Official Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Parisienne&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #fdfaf6;
+            color: #5a4b47;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #fff;
+            border-bottom: 2px solid #e6d3c6;
+            box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+        }
+        header .logo {
+            font-size: 48px;
+            font-family: 'Parisienne', cursive;
+            color: #a0522d;
+        }
+        header nav a {
+            margin: 0 12px;
+            text-decoration: none;
+            color: #5a4b47;
+            font-size: 16px;
+            position: relative;
+            padding: 5px;
+            transition: color 0.3s;
+        }
+        header nav a:hover {
+            color: #a0522d;
+        }
+        .banner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            background: #fff9f5;
+        }
+        .banner-text {
+            flex: 1 1 300px;
+            max-width: 500px;
+            padding: 20px;
+            text-align: center;
+        }
+        .banner-text h1 {
+            font-size: 38px;
+            color: #7b3f00;
+            margin-bottom: 20px;
+            font-family: 'Parisienne', cursive;
+        }
+        .banner-text p {
+            font-size: 18px;
+            color: #6b5e57;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+        .banner-text a {
+            display: inline-block;
+            padding: 12px 28px;
+            background: #a0522d;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.3s;
+        }
+        .banner-text a:hover {
+            background: #8b4513;
+            transform: translateY(-2px);
+        }
+        .banner-img {
+            flex: 1 1 300px;
+            max-width: 500px;
+            padding: 20px;
+            text-align: center;
+        }
+        .banner-img img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .banner-img img:hover {
+            transform: scale(1.03);
+        }
+        iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            display: block;
+            background: #f7f2ef;
+            transition: opacity 0.5s ease, transform 0.5s ease;
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        iframe.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        footer {
+            background: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            border-top: 2px solid #e6d3c6;
+            font-size: 15px;
+            color: #6b5e57;
+            line-height: 1.6;
+        }
+        footer h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+            color: #7b3f00;
+            font-weight: 600;
+        }
+        footer a {
+            color: #a0522d;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: #8b4513;
+        }
+    </style>
+    <script>
+        function slideInContent() {
+            const iframe = document.querySelector('iframe');
+            iframe.classList.remove('active');
+            setTimeout(() => {
+                iframe.classList.add('active');
+                iframe.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 50);
+        }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Krissha's Cake & Pastries</div>
+        <nav>
+            <a href="gariandokrisshajene_home.html" target="contentFrame" onclick="slideInContent()">Home</a>
+            <a href="gariandokrisshajene_about.html" target="contentFrame" onclick="slideInContent()">About Me</a>
+            <a href="gariandokrisshajene_exercise 1.html" target="contentFrame" onclick="slideInContent()">Resume</a>
+            <a href="gariandokrisshajene_exercise 2.html" target="contentFrame" onclick="slideInContent()">Sales Exercise</a>
+            <a href="gariandokrisshajene_recipe.html" target="contentFrame" onclick="slideInContent()">My Favorite Recipe</a>
+            <a href="gariandokrisshajene_myphotos.html" target="contentFrame" onclick="slideInContent()">My Gallery</a>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <div class="banner-text">
+            <h1>Handcrafted Cakes & Pastries</h1>
+            <p>Welcome to Krissha's Cake and Pastries where every cake tells a story! We offer delightful cakes, pastries, and custom-made treats crafted with love and care.</p>
+            <a href="#">Order Online</a>
+        </div>
+        <div class="banner-img">
+            <img src="cake logo.png" alt="Cakes and Pastries">
+        </div>
+    </div>
+
+    <iframe name="contentFrame" src="gariandokrisshajene_index.html" class="active"></iframe>
+
+    <footer>
+        <h3>Contact Us</h3>
+        <p>📍 Brgy. Cavite, Alangalang, Leyte</p>
+        <p>📞 +63 963 910 730 7</p>
+        <p>✉️ gariandokrish@gmail.com</p>
+        <p>Follow us on 
+            <a href="https://www.facebook.com/itssmekrishh24" target="_blank">Facebook</a> | 
+            <a href="https://www.instagram.com/_krishh_aaa?igsh=NWxieDA0cnhhZm9j" target="_blank">Instagram</a>
+        </p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Cake Recipes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f9f5f0;
+            color: #4a2e2b;
+        }
+
+        h1 {
+            text-align: center;
+            color: #a0522d;
+            font-size: 2.8em;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #6b4226;
+            font-size: 1.6em;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #8b5e3c;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .recipe {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .recipe:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .recipe img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            flex-shrink: 0;
+        }
+
+        .recipe-content {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        ul li, ol li {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .recipe {
+                flex-direction: column;
+                align-items: center;
+            }
+            .recipe img {
+                margin-right: 0;
+                width: 100%;
+                height: auto;
+            }
+            .recipe-content {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Delicious Cake Recipes</h1>
+
+    <div class="recipe">
+        <img src="11.jpg" alt="Chocolate Fudge Cake">
+        <div class="recipe-content">
+            <h2>Chocolate Fudge Cake</h2>
+            <h3>Ingredients:</h3>
+            <ul>
+                <li>2 cups all-purpose flour</li>
+                <li>2 cups sugar</li>
+                <li>3/4 cup unsweetened cocoa powder</li>
+                <li>1 1/2 teaspoons baking powder</li>
+                <li>1 1/2 teaspoons baking soda</li>
+                <li>1 teaspoon salt</li>
+                <li>1 cup buttermilk</li>
+                <li>1/2 cup vegetable oil</li>
+                <li>2 large eggs</li>
+                <li>2 teaspoons vanilla extract</li>
+                <li>1 cup boiling water</li>
+                <li>1 cup chocolate frosting</li>
+            </ul>
+            <h3>Instructions:</h3>
+            <ol>
+                <li>Preheat oven to 350°F (175°C).</li>
+                <li>Combine flour, sugar, cocoa, baking powder, baking soda, and salt in a large bowl.</li>
+                <li>Add buttermilk, oil, eggs, and vanilla; beat for 2 minutes.</li>
+                <li>Gradually add boiling water; beat for 1 minute.</li>
+                <li>Pour batter into greased and floured 9x13 inch pan.</li>
+                <li>Bake for 30-35 minutes.</li>
+                <li>Frost with chocolate frosting.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="recipe">
+        <img src="12.jpg" alt="Vanilla Cake with Strawberry Glaze">
+        <div class="recipe-content">
+            <h2>Vanilla Cake with Strawberry Glaze</h2>
+            <h3>Ingredients:</h3>
+            <ul>
+                <li>2 cups all-purpose flour</li>
+                <li>2 cups sugar</li>
+                <li>1 teaspoon baking powder</li>
+                <li>1/2 teaspoon baking soda</li>
+                <li>1/4 teaspoon salt</li>
+                <li>1 cup milk</li>
+                <li>1/2 cup vegetable oil</li>
+                <li>2 large eggs</li>
+                <li>1 teaspoon vanilla extract</li>
+                <li>1 cup strawberry glaze</li>
+            </ul>
+            <h3>Instructions:</h3>
+            <ol>
+                <li>Preheat oven to 350°F (175°C).</li>
+                <li>Combine flour, sugar, baking powder, baking soda, and salt.</li>
+                <li>Add milk, oil, eggs, and vanilla; mix until combined.</li>
+                <li>Pour batter into greased and floured 9x13 inch pan.</li>
+                <li>Bake for 30-35 minutes.</li>
+                <li>Cool completely before frosting with strawberry glaze.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="recipe">
+        <img src="13.jpg" alt="Carrot Cake with Cream Cheese Frosting">
+        <div class="recipe-content">
+            <h2>Carrot Cake with Cream Cheese Frosting</h2>
+            <h3>Ingredients:</h3>
+            <ul>
+                <li>2 cups all-purpose flour</li>
+                <li>2 teaspoons baking soda</li>
+                <li>1 teaspoon ground cinnamon</li>
+                <li>1/2 teaspoon ground nutmeg</li>
+                <li>1/4 teaspoon ground cloves</li>
+                <li>1/2 teaspoon salt</li>
+                <li>1 1/2 cups sugar</li>
+                <li>3/4 cup vegetable oil</li>
+                <li>4 large eggs</li>
+                <li>1 teaspoon vanilla extract</li>
+                <li>2 cups grated carrots</li>
+                <li>1 cup chopped walnuts or pecans</li>
+                <li>1 cup cream cheese frosting</li>
+            </ul>
+            <h3>Instructions:</h3>
+            <ol>
+                <li>Preheat oven to 350°F (175°C).</li>
+                <li>Combine flour, baking soda, cinnamon, nutmeg, cloves, and salt.</li>
+                <li>Add sugar, oil, eggs, and vanilla; mix well.</li>
+                <li>Stir in carrots and nuts.</li>
+                <li>Pour batter into greased and floured 9x13 inch pan.</li>
+                <li>Bake for 30-35 minutes.</li>
+                <li>Cool completely before frosting with cream cheese frosting.</li>
+            </ol>
+        </div>
+    </div>
+
+</body>
+</html>
